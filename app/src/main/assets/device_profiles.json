@@ -1,0 +1,236 @@
+[
+  {
+    "manufacturerKey": ["samsung"],
+    "displayName": "Samsung (One UI)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "Voice Recorder/Call",
+      "Sounds/CallRecordings",
+      "Call",
+      "Recordings/Phone",
+      "Music/Recordings/Call"
+    ],
+    "batteryGuide": {
+      "brandName": "Samsung (One UI)",
+      "tag": "Samsung One UI",
+      "steps": "1. Open Phone Settings → Battery → Background usage limits.\n2. Tap 'Never sleeping apps' → Tap (+) → Add Call Vault.\n3. Open Settings → Apps → Call Vault → Battery → Select 'Unrestricted'."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER",
+      "ASYNC_RENAME_TMP"
+    ]
+  },
+  {
+    "manufacturerKey": ["xiaomi", "redmi", "poco"],
+    "displayName": "Xiaomi / Redmi / POCO (HyperOS / MIUI)",
+    "suggestedFolderCandidates": [
+      "MIUI/sound_recorder/call_rec",
+      "sound_recorder/call_rec",
+      "Recordings/Call",
+      "Recordings/call_rec"
+    ],
+    "batteryGuide": {
+      "brandName": "Xiaomi / Redmi / POCO (HyperOS / MIUI)",
+      "tag": "HyperOS / MIUI",
+      "steps": "1. Open Settings → Apps → Manage Apps → Call Vault.\n2. Enable the 'Autostart' toggle.\n3. Tap Battery Saver in the same menu and select 'No restrictions'."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER",
+      "ASYNC_RENAME_TMP",
+      "DELAYED_MEDIA_INDEX"
+    ]
+  },
+  {
+    "manufacturerKey": ["oneplus"],
+    "displayName": "OnePlus (OxygenOS)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call Recordings",
+      "Music/Recordings/Call Recordings",
+      "Recordings/Phone",
+      "Record/Call",
+      "Recordings/Call",
+      "PhoneRecord"
+    ],
+    "batteryGuide": {
+      "brandName": "OnePlus (OxygenOS)",
+      "tag": "OxygenOS / ColorOS",
+      "steps": "1. Open Phone Settings → Battery → App battery management → Call Vault.\n2. Turn ON both 'Allow background activity' and 'Allow auto-launch'.\n3. Open the Recent Apps screen, tap the three dots above Call Vault, and tap 'Lock'."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER",
+      "DELAYED_MEDIA_INDEX"
+    ]
+  },
+  {
+    "manufacturerKey": ["oppo", "realme"],
+    "displayName": "Oppo / Realme (ColorOS / Realme UI)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call Recordings",
+      "Music/Recordings/Call Recordings",
+      "Recordings/Phone",
+      "Record/Call",
+      "PhoneRecord",
+      "Recordings/Call"
+    ],
+    "batteryGuide": {
+      "brandName": "Oppo / Realme (ColorOS / Realme UI)",
+      "tag": "ColorOS / Realme UI",
+      "steps": "1. Open Settings → Battery → High background power consumption → Enable for Call Vault.\n2. Settings → Apps → Auto-start management → Toggle Call Vault ON.\n3. In Recent Apps overview, drag down Call Vault and tap the lock icon."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER",
+      "DELAYED_MEDIA_INDEX"
+    ]
+  },
+  {
+    "manufacturerKey": ["vivo", "iqoo"],
+    "displayName": "Vivo / iQOO (Funtouch OS / OriginOS)",
+    "suggestedFolderCandidates": [
+      "Record/Call",
+      "Recordings/Call",
+      "VoiceRecorder/Call",
+      "Recordings/Phone"
+    ],
+    "batteryGuide": {
+      "brandName": "Vivo / iQOO (Funtouch OS / OriginOS)",
+      "tag": "Funtouch OS / OriginOS",
+      "steps": "1. Open Settings → Battery → High background power consumption → Toggle ON for Call Vault.\n2. Settings → Applications & Permissions → Autostart → Enable Call Vault.\n3. Lock Call Vault in recent tasks list."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER",
+      "SUBDIRECTORY_NESTING"
+    ]
+  },
+  {
+    "manufacturerKey": ["huawei", "honor"],
+    "displayName": "Huawei / Honor (EMUI / MagicOS)",
+    "suggestedFolderCandidates": [
+      "Sounds/CallRecord",
+      "Sounds/CallRecordings",
+      "Record/Call",
+      "Recordings/Call"
+    ],
+    "batteryGuide": {
+      "brandName": "Huawei / Honor (EMUI / MagicOS)",
+      "tag": "EMUI / MagicOS",
+      "steps": "1. Open Settings → Battery → App launch → Find Call Vault.\n2. Disable 'Manage automatically' and turn ON Auto-launch, Secondary launch, and Run in background."
+    },
+    "quirks": [
+      "AGGRESSIVE_BATTERY_FREEZER"
+    ]
+  },
+  {
+    "manufacturerKey": ["google"],
+    "displayName": "Google Pixel (Stock Android)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "Recordings/Phone",
+      "CallRecordings"
+    ],
+    "batteryGuide": {
+      "brandName": "Google Pixel (Stock Android)",
+      "tag": "Stock Android",
+      "steps": "1. Open Settings → Apps → Call Vault → App battery usage.\n2. Choose 'Unrestricted' instead of Optimized."
+    },
+    "quirks": [
+      "PROTECTED_APP_DIALER"
+    ]
+  },
+  {
+    "manufacturerKey": ["motorola", "moto", "lenovo"],
+    "displayName": "Motorola / Lenovo (MyUX / Stock)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "Recordings/Phone",
+      "CallRecordings",
+      "Recordings/Call Recordings"
+    ],
+    "batteryGuide": {
+      "brandName": "Motorola / Lenovo (MyUX / Stock)",
+      "tag": "MyUX / Stock",
+      "steps": "1. Open Settings → Apps → Call Vault → App battery usage.\n2. Select 'Unrestricted'."
+    },
+    "quirks": [
+      "PROTECTED_APP_DIALER"
+    ]
+  },
+  {
+    "manufacturerKey": ["nothing"],
+    "displayName": "Nothing (Nothing OS)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "Recordings/Call Recordings",
+      "CallRecordings"
+    ],
+    "batteryGuide": {
+      "brandName": "Nothing (Nothing OS)",
+      "tag": "Nothing OS",
+      "steps": "1. Open Settings → Apps → Call Vault → App battery usage.\n2. Choose 'Unrestricted'."
+    },
+    "quirks": [
+      "PROTECTED_APP_DIALER"
+    ]
+  },
+  {
+    "manufacturerKey": ["asus", "sony", "nokia", "hmd"],
+    "displayName": "ASUS / Sony / Nokia (Stock / ZenUI)",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "CallRecordings",
+      "CallRecord",
+      "Recordings/Call Recordings"
+    ],
+    "batteryGuide": {
+      "brandName": "ASUS / Sony / Nokia",
+      "tag": "Stock / ZenUI",
+      "steps": "1. Open Settings → Apps → Call Vault → Battery.\n2. Choose 'Unrestricted' so background backups are never interrupted."
+    },
+    "quirks": [
+      "PROTECTED_APP_DIALER"
+    ]
+  },
+  {
+    "manufacturerKey": ["transsion", "tecno", "infinix", "itel"],
+    "displayName": "Tecno / Infinix / itel (HiOS / XOS)",
+    "suggestedFolderCandidates": [
+      "PhoneRecord",
+      "Record/Call",
+      "Recordings/Call",
+      "Recordings/Call Recordings"
+    ],
+    "batteryGuide": {
+      "brandName": "Tecno / Infinix / itel (HiOS / XOS)",
+      "tag": "HiOS / XOS",
+      "steps": "1. Open Phone Master / Settings → Power Management.\n2. Add Call Vault to Protected Apps / White List.\n3. Enable Auto-start permission."
+    },
+    "quirks": [
+      "NON_STANDARD_MIME",
+      "SUBDIRECTORY_NESTING"
+    ]
+  },
+  {
+    "manufacturerKey": ["generic", "fallback"],
+    "displayName": "Standard Android Device",
+    "suggestedFolderCandidates": [
+      "Recordings/Call",
+      "Recordings/Call Recordings",
+      "Recordings/Phone",
+      "Music/Recordings/Call Recordings",
+      "Music/Recordings/Call",
+      "MIUI/sound_recorder/call_rec",
+      "Call",
+      "CallRecordings",
+      "Record/Call",
+      "Sounds/CallRecordings",
+      "Sounds/CallRecord",
+      "Voice Recorder/Call",
+      "PhoneRecord"
+    ],
+    "batteryGuide": {
+      "brandName": "Android Device",
+      "tag": "Stock Android",
+      "steps": "1. Open Phone Settings → Apps → Call Vault → Battery.\n2. Choose 'Unrestricted' so background backups are never interrupted."
+    },
+    "quirks": []
+  }
+]

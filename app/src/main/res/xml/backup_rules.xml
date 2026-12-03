@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude local SQLite/Room database holding recordings & upload state -->
+    <exclude domain="database" path="callvault.db" />
+    <exclude domain="database" path="callvault.db-wal" />
+    <exclude domain="database" path="callvault.db-shm" />
+    <!-- Exclude shared preferences and datastore holding auth state & folder paths -->
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="datastore" />
+    <exclude domain="file" path="datastore/callvault_preferences.preferences_pb" />
+    <!-- Exclude encrypted token storage -->
+    <exclude domain="file" path="auth_tokens.enc" />
+</full-backup-content>

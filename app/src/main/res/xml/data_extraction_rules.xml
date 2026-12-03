@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Disallow sensitive credentials and database from cloud backup -->
+        <exclude domain="database" path="callvault.db" />
+        <exclude domain="database" path="callvault.db-wal" />
+        <exclude domain="database" path="callvault.db-shm" />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="datastore" />
+        <exclude domain="file" path="datastore/callvault_preferences.preferences_pb" />
+        <exclude domain="file" path="auth_tokens.enc" />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Disallow tokens and database transfer to avoid credential leakage across devices -->
+        <exclude domain="database" path="callvault.db" />
+        <exclude domain="database" path="callvault.db-wal" />
+        <exclude domain="database" path="callvault.db-shm" />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="datastore" />
+        <exclude domain="file" path="datastore/callvault_preferences.preferences_pb" />
+        <exclude domain="file" path="auth_tokens.enc" />
+    </device-transfer>
+</data-extraction-rules>
